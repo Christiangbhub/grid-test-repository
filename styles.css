@@ -1,0 +1,40 @@
+body {
+  background-color: #81e6e6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  display: grid;
+  gap: 1.5em;
+}
+
+.box {
+  background-color: red;
+  padding: 1.5em;
+}
+
+.box1 {
+  background-color: pink;
+}
+
+.box2 {
+  background-color: lightgreen;
+}
+
+.box3 {
+  background-color: indianred;
+}
+
+.box4 {
+  background-color: yellow;
+}
+
+@media (min-width: 45rem) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-row-span {
+    grid-column: span 3;
+  }
+}
